@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --font-cofrade: "Cormorant Garamond", serif;
   --font-serif: Lora, serif;

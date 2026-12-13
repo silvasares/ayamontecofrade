@@ -223,7 +223,7 @@ const CalendarPage: React.FC<Props> = () => {
       <div
         className="fixed inset-0 z-0 pointer-events-none opacity-[0.08] dark:opacity-[0.06]"
         style={{
-          backgroundImage: 'url(/bg-candle.jpg)',
+          backgroundImage: 'url(./bg-candle.jpg)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat'
